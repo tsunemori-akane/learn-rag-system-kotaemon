@@ -1,0 +1,12 @@
+[project]
+name = "rag-pages"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "CAL", email = "po6271933@gmail.com" }]
+requires-python = ">=3.14"
+dependencies = ["gradio>=6.0,<7"]
+
+[build-system]
+requires = ["uv_build>=0.11.27,<0.12.0"]
+build-backend = "uv_build"
